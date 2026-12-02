@@ -1,4 +1,7 @@
-﻿function PlannedValue() {
-  return <h1>PlannedValue</h1>;
+﻿import ValueEntries from "../ValueEntries";
+
+function PlannedValue() {
+  return <ValueEntries kind="planned" />;
 }
+
 export default PlannedValue;

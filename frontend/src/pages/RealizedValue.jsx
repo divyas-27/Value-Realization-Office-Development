@@ -1,4 +1,7 @@
-﻿function RealizedValue() {
-  return <h1>RealizedValue</h1>;
+﻿import ValueEntries from "../ValueEntries";
+
+function RealizedValue() {
+  return <ValueEntries kind="realized" />;
 }
+
 export default RealizedValue;

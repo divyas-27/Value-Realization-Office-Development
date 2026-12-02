@@ -6,3 +6,4 @@ psycopg[binary]
 bcrypt
 pyjwt
 python-dotenv
+reportLab
